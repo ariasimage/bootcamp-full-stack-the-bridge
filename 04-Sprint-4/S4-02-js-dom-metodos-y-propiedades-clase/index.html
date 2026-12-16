@@ -1,0 +1,103 @@
+<!-- *** Lo primero que debes hacer es FORKEAR este documento *** -->
+<!-- *** si tenéis dos veces abierto el mismo proyecto no se refrescará y dará problemas *** -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>JS MOLA</title>
+    <link href="./styles.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="warning red">
+          <span
+            >Si tienes dos veces abierto el mismo proyecto no se refrescará y
+            dará problemas. Trabaja siempre desde un solo espacio 💻</span
+          >
+        </div>
+        <div class="warning yellow">
+          <span
+            >Lo primero que debes hacer es <strong><i>FORK</i></strong> de este
+            documento.</span
+          >
+          <span>💾 Recuerda guardar tus cambios para no perderlos.</span>
+        </div>
+      </header>
+      <h2>El DOM</h2>
+      <p>
+        El <strong>DOM, o Document Object Model</strong>, es una representación
+        de la estructura de un documento HTML que proporciona una forma de
+        interactuar y manipular los elementos de la página mediante
+        programación. Esencialmente, el DOM convierte una página web en un árbol
+        de objetos que puedes manipular con JavaScript para cambiar su
+        contenido, estructura y estilo.
+      </p>
+      <h3>Métodos</h3>
+      <p>
+        Hay una amplia gama de métodos que permiten interactuar, manipular y
+        acceder a los elementos y nodos de un documento HTML. Estos métodos
+        facilitan la modificación de la estructura, el estilo y el contenido de
+        la página web. Aquí te mostraré algunos de los métodos del DOM más
+        comunes y útiles:
+      </p>
+      <ul>
+        <li>document.getElementById(id): Devuelve un elemento por su ID.</li>
+        <li>
+          document.querySelector(selector): Devuelve el primer elemento que
+          coincide con un selector CSS.
+        </li>
+        <li>
+          document.querySelectorAll(selector): Devuelve todos los elementos que
+          coinciden con un selector CSS.
+        </li>
+      </ul>
+      <h3>Propiedades</h3>
+      <ul>
+        <li>
+          innerHTML: Obtiene o establece el contenido HTML de un elemento.
+        </li>
+        <li>
+          textContent: Obtiene o establece el contenido de texto de un elemento.
+        </li>
+        <li>
+          setAttribute(name, value): Establece un atributo en un elemento.
+        </li>
+      </ul>
+      <h3>Ejercicio</h3>
+      <p>En el siguiente documento HTML haz lo siguiente</p>
+      <ul>
+        <li>
+          Guarda en una variable la clase "boxContainer" que aparece por primera
+          vez
+        </li>
+        <li>
+          Guarda en una variable la clase "boxContainer" que aparece por segunda
+          vez
+        </li>
+        <li>Guarda en una variable el ID "textChange"</li>
+        <li>Guarda en una variable el ID "elementChange"</li>
+        <li>Cambia el texto que está en "textChange"</li>
+        <li>
+          Cambia el elemento que está en "elementChange" por una lista de 3
+          elelementos (añade un texto a cada item)
+        </li>
+      </ul>
+      <article>
+        <div class="boxContainer">
+          <div id="textChange">
+            <p>Este es el texto para cambiar</p>
+          </div>
+        </div>
+        <div class="boxContainer">
+          <div id="elementChange">
+            <p>Este es el elemento para cambiar</p>
+          </div>
+        </div>
+      </article>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

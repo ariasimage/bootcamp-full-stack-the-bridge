@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: black;
+  background-color: white;
+}
+
+main {
+  padding: 1rem;
+}
+
+.warning {
+  margin: 0 0 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+.yellow {
+  background-color: #fdda9c;
+  border-left: 5px solid brown;
+}
+.yellow span {
+  display: block;
+}
+.red {
+  background-color: #ffe1e3;
+  border-left: 5px solid red;
+}
+.boxContainer {
+  display: flex;
+}
+.boxPink,
+.boxBlue,
+.boxGreen {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+}
+.boxPink {
+  background-color: pink;
+}
+
+.boxBlue {
+  background-color: blue;
+}
+
+.boxGreen {
+  background-color: green;
+}
+
+.boxOne,
+.boxTwo,
+.boxThree,
+.boxFour,
+.boxMove {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  margin: 10px;
+}
+
+.linkClass {
+  color: rgb(211, 43, 71);
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* AQUÍ TUS CSS */
+
+.boxOne {
+  transform: translateY(20px);
+}
+
+.boxTwo {
+  transform: scale(1.3);
+}
+
+.boxThree {
+  transform: rotate(45deg);
+  border-right: 5px solid blue;
+}
+
+.boxFour {
+  transform: skew(45deg);
+  border-right: 5px solid blue;
+}
+
+.linkClass {
+  transition: color 0.5s linear;
+}
+
+.linkClass:hover {
+  color: green;
+}
+
+/* .boxMove {
+  animation: boxAnimation 4s infinite;
+} */
+
+@keyframes boxAnimation {
+  0% {
+    background-color: red;
+    transform: translate(0px, 0px);
+  }
+  25% {
+    background-color: green;
+    transform: translate(200px, 0px);
+  }
+  50% {
+    background-color: yellow;
+    transform: translate(200px, 200px);
+  }
+  75% {
+    background-color: blue;
+    transform: translate(0px, 200px);
+  }
+  100% {
+    background-color: red;
+    transform: translate(0px, 0px);
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .boxPink {
+    background-color: green;
+    transition: all 1s linear;
+  }
+}
+
+@media (min-width: 600px) {
+  .boxGreen {
+    transform: rotate(45deg);
+    transition: all 1s linear;
+  }
+}
+
+@media (min-width: 550px) {
+  .boxBlue {
+    transform: translateY(-20px);
+    transition: all 1s linear;
+  }
+}

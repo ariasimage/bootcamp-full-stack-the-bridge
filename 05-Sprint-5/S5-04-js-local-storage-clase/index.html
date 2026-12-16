@@ -1,0 +1,70 @@
+<!-- *** Lo primero que debes hacer es FORKEAR este documento *** -->
+<!-- *** si tenéis dos veces abierto el mismo proyecto no se refrescará y dará problemas *** -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>JS MOLA</title>
+    <link href="./styles.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="warning red">
+          <span
+            >Si tienes dos veces abierto el mismo proyecto no se refrescará y
+            dará problemas. Trabaja siempre desde un solo espacio 💻</span
+          >
+        </div>
+        <div class="warning yellow">
+          <span
+            >Lo primero que debes hacer es <strong><i>FORK</i></strong> de este
+            documento.</span
+          >
+          <span>💾 Recuerda guardar tus cambios para no perderlos.</span>
+        </div>
+      </header>
+      <h2>Local storage y session storage</h2>
+      <p>
+        Ambos términos, "Local Storage" y "Session Storage", se refieren a la
+        misma tecnología en el contexto del desarrollo web. La API de
+        almacenamiento web proporciona un medio sencillo para almacenar datos
+        clave-valor de manera persistente en el navegador web. Sin embargo, hay
+        una distinción importante entre dos tipos de almacenamiento web:
+        localStorage y sessionStorage.
+      </p>
+      <p>
+        <strong>localStorage:</strong> Los datos almacenados en localStorage
+        persisten incluso después de cerrar y volver a abrir el navegador. Estos
+        datos permanecen almacenados hasta que se borren explícitamente o se
+        eliminen mediante el código.
+      </p>
+      <p>
+        <strong>sessionStorage:</strong> Los datos almacenados en sessionStorage
+        también son clave-valor, pero tienen un ciclo de vida más corto. Estos
+        datos solo persisten durante la sesión de navegación. Si cierras la
+        pestaña o el navegador, los datos en sessionStorage se perderán. En
+        resumen, si necesitas que los datos persistan más allá de una sesión de
+        navegación, puedes usar localStorage. Si prefieres que los datos se
+        eliminen cuando se cierra la pestaña o el navegador, puedes optar por
+        sessionStorage.
+      </p>
+      <p><strong>Ejercicio</strong></p>
+      <ul>
+        <li>Guarda tu nombre en el local Storage</li>
+        <li>
+          Recupera el nombre del local storage y añadela a tu página en el ID
+          myName
+        </li>
+        <li>Cambia el nombre</li>
+        <li>Eliminar el nombre del local Storage</li>
+      </ul>
+      <hr />
+      <div id="myName"></div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

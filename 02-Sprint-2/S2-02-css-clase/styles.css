@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: black;
+  background-color: white;
+}
+
+main {
+  padding: 1rem;
+}
+
+.warning {
+  margin: 0 0 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100%;
+  height: auto;
+}
+.yellow {
+  background-color: #fdda9c;
+  border-left: 5px solid brown;
+}
+.yellow span {
+  display: block;
+}
+.red {
+  background-color: #ffe1e3;
+  border-left: 5px solid red;
+}
+
+/* AQUÍ TUS CSS */
+
+/* div,
+article {
+  width: 200px;
+  height: 200px;
+}
+
+div {
+  margin: 20px;
+  padding: 20px;
+}
+
+.element-black {
+  background-color: #000;
+}
+
+#element-red {
+  background-color: #cf0303;
+}
+
+h2 {
+  color: #03a503;
+  font-size: 40px;
+}
+
+p {
+  color: #0202d1;
+  font-size: 20px;
+}
+
+img[alt] {
+  border: 5px solid yellow;
+  width: 400px;
+}
+
+img {
+  width: 300px;
+}
+
+a {
+  text-decoration: none;
+} */
+
+img {
+  width: 300px;
+}
+
+.element-containerflex {
+  display: flex;
+  justify-content: space-between;
+  border: 3px solid red;
+}
+
+.element-flexblack {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

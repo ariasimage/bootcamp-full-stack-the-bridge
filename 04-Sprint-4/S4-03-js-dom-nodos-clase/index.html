@@ -1,0 +1,81 @@
+<!-- *** Lo primero que debes hacer es FORKEAR este documento *** -->
+<!-- *** si tenéis dos veces abierto el mismo proyecto no se refrescará y dará problemas *** -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>JS MOLA</title>
+    <link href="./styles.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="warning red">
+          <span
+            >Si tienes dos veces abierto el mismo proyecto no se refrescará y
+            dará problemas. Trabaja siempre desde un solo espacio 💻</span
+          >
+        </div>
+        <div class="warning yellow">
+          <span
+            >Lo primero que debes hacer es <strong><i>FORK</i></strong> de este
+            documento.</span
+          >
+          <span>💾 Recuerda guardar tus cambios para no perderlos.</span>
+        </div>
+      </header>
+
+      <article>
+        <div class="boxContainer">
+          <div id="textChange">
+            <p>Este es el texto para cambiar</p>
+          </div>
+        </div>
+        <div class="boxContainer">
+          <div id="elementChange">
+            <p>Este es el elemento para cambiar</p>
+          </div>
+        </div>
+      </article>
+      <h3>Nodos</h3>
+      <ul>
+        <li>
+          document.createElement(tagName): Crea un nuevo elemento con la
+          etiqueta especificada.
+        </li>
+        <li>document.createTextNode(tagName): Crea un nuevo texto</li>
+        <li>
+          element.appendChild(childElement): Agrega un nuevo nodo como hijo de
+          un elemento.
+        </li>
+        <li>
+          element.removeChild(childElement): Elimina un nodo hijo de un
+          elemento.
+        </li>
+        <li>
+          element.replaceChild(newChild, oldChild): Reemplaza un nodo hijo con
+          otro nodo.
+        </li>
+        <li>
+          element.insertAdjacentHTML(position, text): Inserta HTML en un punto
+          específico en relación con el elemento actual.
+        </li>
+      </ul>
+      <h3>Ejercicio</h3>
+      <p>En el anterior HTML en el que hemos trabajado haz lo siguiente:</p>
+      <ul>
+        <li>Crea un NODO "section"</li>
+        <li>Crea un NODO "article"</li>
+        <li>Añade dentro del "section" creado el NODO "article"</li>
+        <li>
+          Añade dentro de ese "section" un párrafo con el texto: "Este es un
+          NODO nuevo"
+        </li>
+        <li>Añade todo esto en el segundo "boxContainer"</li>
+      </ul>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

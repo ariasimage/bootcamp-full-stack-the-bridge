@@ -1,0 +1,88 @@
+<!-- *** Lo primero que debes hacer es FORKEAR este documento *** -->
+<!-- *** si tenéis dos veces abierto el mismo proyecto no se refrescará y dará problemas *** -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>JS MOLA</title>
+    <link href="./styles.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="warning red">
+          <span
+            >Si tienes dos veces abierto el mismo proyecto no se refrescará y
+            dará problemas. Trabaja siempre desde un solo espacio 💻</span
+          >
+        </div>
+        <div class="warning yellow">
+          <span
+            >Lo primero que debes hacer es <strong><i>FORK</i></strong> de este
+            documento.</span
+          >
+          <span>💾 Recuerda guardar tus cambios para no perderlos.</span>
+        </div>
+      </header>
+      <article>
+        <div class="boxContainer">
+          <div id="textChange">
+            <p>Este es el texto para cambiar</p>
+          </div>
+        </div>
+        <div class="boxContainer">
+          <div id="elementChange">
+            <p>Este es el elemento para cambiar</p>
+          </div>
+        </div>
+      </article>
+      <button id="pulse">Púlsame</button>
+      <div id="addText"></div>
+      <h3>Eventos</h3>
+      <p>
+        Registra una función que se llamará cuando ocurra un evento en el
+        elemento. Lo haremos con addEventListener(event, function):
+      </p>
+      <h4>Eventos de Ratón:</h4>
+      <ul>
+        <li>click: Se desencadena cuando se hace clic en un elemento.</li>
+        <li>
+          mouseover: Se desencadena cuando el puntero del ratón entra en un
+          elemento.
+        </li>
+        <li>
+          mouseout: Se desencadena cuando el puntero del ratón sale de un
+          elemento.
+        </li>
+        <li>
+          mousemove: Se desencadena cuando el puntero del ratón se mueve sobre
+          un elemento.
+        </li>
+        <li>
+          mousedown: Se desencadena cuando se presiona un botón del ratón
+          mientras está sobre un elemento.
+        </li>
+        <li>
+          mouseup: Se desencadena cuando se libera un botón del ratón sobre un
+          elemento.
+        </li>
+      </ul>
+      <h4>Eventos de Teclado:</h4>
+      <ul>
+        <li>keydown: Se desencadena cuando se presiona una tecla.</li>
+        <li>keyup: Se desencadena cuando se suelta una tecla.</li>
+      </ul>
+      <h3>Ejercicio</h3>
+      <p>En el anterior HTML en el que hemos trabajado haz lo siguiente:</p>
+      <ul>
+        <li>Crea en HTML un botón que ponga dentro "Púlsame"</li>
+        <li>Crea debajo del botón un DIV con el ID "addText"</li>
+        <li>Cuando se pulse en el botón debe aparecer el texto "OUYEAH!!!"</li>
+      </ul>
+      <!-- Aquí tu código -->
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

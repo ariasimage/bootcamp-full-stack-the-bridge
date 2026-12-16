@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Escribe aquí tu código */
+
+.tarjeta {
+  border-radius: 20px;
+  background-color: #e5e7e6;
+  margin: 20px;
+  padding: 25px;
+}
+
+.tarjeta h1 {
+  color: #05814e;
+}
+
+.tarjeta a:hover {
+  color: #05814e;
+}

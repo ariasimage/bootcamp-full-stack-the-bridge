@@ -1,0 +1,75 @@
+<!-- *** Lo primero que debes hacer es FORKEAR este documento *** -->
+<!-- *** si tenéis dos veces abierto el mismo proyecto no se refrescará y dará problemas *** -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>JS MOLA</title>
+    <link href="./styles.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="warning red">
+          <span
+            >Si tienes dos veces abierto el mismo proyecto no se refrescará y
+            dará problemas. Trabaja siempre desde un solo espacio 💻</span
+          >
+        </div>
+        <div class="warning yellow">
+          <span
+            >Lo primero que debes hacer es <strong><i>FORK</i></strong> de este
+            documento.</span
+          >
+          <span>💾 Recuerda guardar tus cambios para no perderlos.</span>
+        </div>
+      </header>
+      <h2>Funciones puras y Arrow functions</h2>
+      <h3>Funciones puras</h3>
+      <p>
+        Una función pura en JavaScript es una función que produce un resultado
+        basado únicamente en sus entradas (argumentos) y no tiene efectos
+        secundarios en el entorno. Esto significa que:
+      </p>
+      <ul>
+        <li>
+          El resultado de una función pura es predecible y siempre es el mismo
+          para las mismas entradas.
+        </li>
+        <li>No modifica ni depende de variables externas o globales.</li>
+        <li>
+          No realiza acciones que afecten al entorno global, como cambiar el
+          DOM.
+        </li>
+      </ul>
+      <h4>Ejercicio</h4>
+      <ul>
+        <li>Crea una función pura "sumar" que se pasen dos argumentos</li>
+        <li>haz que ese resultado salga en consola</li>
+      </ul>
+      <h3>Arrow Functions (funciones flecha =>)</h3>
+      <p>
+        son una característica introducida en ECMAScript 6 (también conocido
+        como ES6) para definir funciones de manera más concisa en JavaScript.
+      </p>
+      <ul>
+        <li>
+          Las Arrow Functions permiten escribir funciones de manera más concisa,
+          especialmente útiles para funciones pequeñas y simples.
+        </li>
+        <li>
+          this léxico: Una de las diferencias clave es que las Arrow Functions
+          utilizan un this léxico, lo que significa que heredan el valor this
+          del contexto en el que se definen.
+        </li>
+      </ul>
+      <h4>Ejercicio</h4>
+      <ul>
+        <li>Pasa la función sumar a una función flecha</li>
+      </ul>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

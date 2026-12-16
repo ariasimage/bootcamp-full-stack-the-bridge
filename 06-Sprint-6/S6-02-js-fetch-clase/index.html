@@ -1,0 +1,67 @@
+<!-- *** Lo primero que debes hacer es FORKEAR este documento *** -->
+<!-- *** si tenéis dos veces abierto el mismo proyecto no se refrescará y dará problemas *** -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>JS MOLA</title>
+    <link href="./styles.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="warning red">
+          <span
+            >Si tienes dos veces abierto el mismo proyecto no se refrescará y
+            dará problemas. Trabaja siempre desde un solo espacio 💻</span
+          >
+        </div>
+        <div class="warning yellow">
+          <span
+            >Lo primero que debes hacer es <strong><i>FORK</i></strong> de este
+            documento.</span
+          >
+          <span>💾 Recuerda guardar tus cambios para no perderlos.</span>
+        </div>
+      </header>
+      <h2>Fetch</h2>
+      <p>
+        fetch es una función en JavaScript que se utiliza para realizar
+        peticiones HTTP a servidores remotos y recuperar recursos, como datos
+        JSON, archivos, HTML, imágenes, etc. Es una forma moderna de realizar
+        solicitudes de red en aplicaciones web y se utiliza comúnmente para
+        interactuar con servicios web, APIs y obtener datos en tiempo real.
+        fetch devuelve una Promesa que resuelve en la respuesta a la solicitud
+        HTTP.
+      </p>
+      <h3>Ejercicio</h3>
+      <ul>
+        <li>
+          Crea una página HTML con un botón que diga "Obtener broma de Chuck
+          Norris" y un área de texto vacía.
+        </li>
+        <li>
+          Utiliza JavaScript y fetch para realizar una solicitud a la API
+          pública de Chuck Norris Jokes
+          (https://api.chucknorris.io/jokes/random) cuando se haga clic en el
+          botón.
+        </li>
+        <li>
+          Maneja la respuesta para mostrar el chiste de Chuck Norris en el área
+          de texto.
+        </li>
+        <li>
+          Agrega manejo de errores para mostrar un mensaje si la solicitud no es
+          exitosa.
+        </li>
+      </ul>
+      <hr />
+      <!-- tu código aquí -->
+      <button id="getjokesButton">Obtener broma Chuck Norris</button>
+      <div id="jokeArea"></div>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,173 @@
+<!-- *** Lo primero que debes hacer es FORKEAR este documento *** -->
+<!-- *** si tenéis dos veces abierto el mismo proyecto no se refrescará y dará problemas *** -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>HTML MOLA</title>
+    <link href="./styles.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="warning yellow">
+          <span
+            >Lo primero que debes hacer es <strong><i>FORK</i></strong> de este
+            documento</span
+          ><span>💾 Recuerda guardar tus cambios para no perderlos.</span>
+        </div>
+        <div class="warning red">
+          <span
+            >Si tienes dos veces abierto el mismo proyecto no se refrescará y
+            dará problemas. Trabaja siempre desde un solo espacio 💻</span
+          >
+        </div>
+      </header>
+      <h2>Transform, transiciones y animaciones</h2>
+      <h3>Transform</h3>
+      <p>
+        Transform es una propiedad CSS que permite aplicar transformaciones
+        geométricas a los elementos HTML. Las transformaciones se pueden
+        utilizar para mover, escalar, rotar o distorsionar los elementos.
+      </p>
+      <p>
+        Las propiedades de transform se utilizan para especificar las
+        transformaciones que se aplicarán a un elemento. Algunas de las
+        propiedades más comunes son:
+      </p>
+      <ul>
+        <li>translate: Mueve el elemento a lo largo de los ejes x, y o z.</li>
+        <li>scale: Escala el elemento a un factor especificado.</li>
+        <li>rotate: Rota el elemento en un ángulo especificado.</li>
+        <li>skew: Distorsiona el elemento en un ángulo especificado.</li>
+      </ul>
+      <h3>Ejercicio</h3>
+      <p>Entra en "styles.css" y haz lo siguiente</p>
+      <ul>
+        <li>Mueve la caja "boxOne" 20px hacia abajo</li>
+        <li>Haz la caja "boxTwo" dos veces más grade</li>
+        <li>Rota la caja "boxThree" 45º</li>
+        <li>Distorsiona la caja "boxFour" 45º</li>
+      </ul>
+
+      <div class="boxContainer">
+        <div class="boxOne"></div>
+        <div class="boxTwo"></div>
+        <div class="boxThree"></div>
+        <div class="boxFour"></div>
+      </div>
+      <hr />
+      <hr />
+      <h3>Transiciones</h3>
+      <p>
+        Transiciones son un tipo de animación CSS que permite aplicar cambios
+        graduales a las propiedades CSS de un elemento. Las transiciones se
+        pueden utilizar para crear efectos como la aparición, la desaparición o
+        el cambio de tamaño.
+      </p>
+      <ul>
+        <li>
+          transition-property: Especifica las propiedades CSS que se cambiarán
+          durante la transición.
+        </li>
+        <li>
+          transition-duration: Especifica la duración de la transición en
+          segundos.
+        </li>
+        <li>
+          transition-timing-function: Especifica la función de tiempo que se
+          utilizará para la transición.
+        </li>
+      </ul>
+      <h3>Ejercicio</h3>
+      <p>Entra en "styles.css" y haz lo siguiente</p>
+      <ul>
+        <li>Haz un HOVER al enlace</li>
+        <li>Haz que esa transición de HOVER cambie a verde en 1 segundo</li>
+      </ul>
+      <a class="linkClass" href="#">Soy un enlace</a>
+      <hr />
+      <hr />
+      <h3>Animaciones</h3>
+      <p>
+        Animaciones son un tipo de animación CSS que permite crear animaciones
+        complejas que combinan transiciones y transformaciones. Las animaciones
+        se pueden utilizar para crear efectos como la apertura de un menú o el
+        movimiento de un personaje.
+      </p>
+      <ul>
+        <li>
+          animation-name: Especifica el nombre de la animación que se aplicará
+          al elemento.
+        </li>
+        <li>
+          animation-duration: Especifica la duración de la animación en
+          segundos.
+        </li>
+        <li>
+          animation-timing-function: Especifica la función de tiempo que se
+          utilizará para la animación.
+        </li>
+        <li>
+          animation-delay: Especifica la demora antes de que comience la
+          animación.
+        </li>
+      </ul>
+      <h3>Ejercicio</h3>
+      <p>Entra en "styles.css" y haz lo siguiente</p>
+      <ul>
+        <li>Crea una animación que se llame "boxAnimation"</li>
+        <li>
+          Haz que la la caja llamada "boxMove" haga una animación de 4sec de que
+          describa un cuadrado cambiando de color
+        </li>
+      </ul>
+      <div class="boxMove"></div>
+      <hr />
+      <hr />
+      <h2>Media Queries (Mobile first)</h2>
+      <p>
+        Mediaqueries son una característica de CSS que permite adaptar el diseño
+        de una página web a diferentes dispositivos y resoluciones. Las
+        mediaqueries se utilizan para especificar las condiciones en las que se
+        aplicarán las reglas CSS.
+      </p>
+      <p>
+        La sintáxis es la siguiente: @media [tipo de medio][condiciones] {
+        reglas CSS; }
+      </p>
+      <ul>
+        <li>
+          screen: Se aplica a los dispositivos de pantalla, como ordenadores,
+          teléfonos y tabletas.
+        </li>
+        <li>print: Se aplica a los documentos impresos.</li>
+        <li>speech: Se aplica a los dispositivos de voz.</li>
+        <li>all: Se aplica a todos los dispositivos. (por defecto)</li>
+      </ul>
+      <h3>Ejercicio</h3>
+      <p>Entra en "styles.css" y haz lo siguiente</p>
+      <ul>
+        <li>
+          Haz que, cuando la medida del navegador sea inferior a 500px de ancho,
+          la "boxPink" se convierta en verde con una transición de 1s
+        </li>
+        <li>
+          Haz que, cuando la medida del navegador sea mayor de 600px de ancho,
+          la "boxGreen" gire 180º
+        </li>
+        <li>
+          Haz que, cuando la medida del navegador sea superior a 550px de ancho,
+          la "boxBlue" se mueva hacia arriba 20px
+        </li>
+      </ul>
+      <div class="boxContainer">
+        <div class="boxPink"></div>
+        <div class="boxBlue"></div>
+        <div class="boxGreen"></div>
+      </div>
+    </main>
+  </body>
+</html>

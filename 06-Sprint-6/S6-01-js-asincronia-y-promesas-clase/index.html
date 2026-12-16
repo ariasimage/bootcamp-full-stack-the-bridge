@@ -1,0 +1,71 @@
+<!-- *** Lo primero que debes hacer es FORKEAR este documento *** -->
+<!-- *** si tenéis dos veces abierto el mismo proyecto no se refrescará y dará problemas *** -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>JS MOLA</title>
+    <link href="./styles.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="warning red">
+          <span
+            >Si tienes dos veces abierto el mismo proyecto no se refrescará y
+            dará problemas. Trabaja siempre desde un solo espacio 💻</span
+          >
+        </div>
+        <div class="warning yellow">
+          <span
+            >Lo primero que debes hacer es <strong><i>FORK</i></strong> de este
+            documento.</span
+          >
+          <span>💾 Recuerda guardar tus cambios para no perderlos.</span>
+        </div>
+      </header>
+      <h2>Asincronía y Promesas</h2>
+      <h3>Asincronía</h3>
+      <p>
+        Se refiere a la capacidad de realizar operaciones sin bloquear la
+        ejecución del resto del código. En un entorno asíncrono, las tareas
+        pueden ejecutarse en segundo plano y el programa puede continuar
+        ejecutando otras instrucciones en lugar de esperar a que se complete una
+        tarea. La asincronía es crucial para manejar operaciones que pueden
+        llevar tiempo, como las solicitudes de red, la lectura/escritura de
+        archivos, etc.
+      </p>
+      <h3>Promesas</h3>
+      <p>
+        Una Promesa es un objeto que representa la eventual finalización o fallo
+        de una operación asíncrona. Las Promesas proporcionan una forma más
+        limpia y estructurada de trabajar con código asíncrono en comparación
+        con los callbacks anidados. Una Promesa puede estar en uno de los
+        siguientes estados: pendiente (pending), resuelta (fulfilled), o
+        rechazada (rejected).
+      </p>
+      <p><strong>Ejercicio</strong></p>
+      <ul>
+        <li>Crea una variable nombre1 sin asignar</li>
+        <li>
+          Simula una petición asincrona usando setTimeout(() de 1 segundo, donde
+          nombre1 valga 'Pedro'
+        </li>
+        <li>crea un console.log() de la variable nombre1</li>
+        <li>Haz una promesa para que ese nombre1 salga en consola</li>
+        <li>
+          Simula otra petición asincrona usando setTimeout(() de 3 segundos, con
+          una variable dentro llamada nombre2 con valor 'Juan'
+        </li>
+        <li>Haz una promesa para que ese nombre1 salga en consola</li>
+        <li>
+          Concatena las dos promesas. Cuando finalice la primera carga la
+          segunda y retorna los resultados
+        </li>
+      </ul>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

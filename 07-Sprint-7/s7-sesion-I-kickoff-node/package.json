@@ -1,0 +1,22 @@
+{
+  "name": "s7-sesion-i-kickoff-node",
+  "version": "1.0.0",
+  "description": "Al finalizar esta clase, serás capaz de:",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Reyeslim/s7-sesion-I-kickoff-node.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Reyeslim/s7-sesion-I-kickoff-node/issues"
+  },
+  "homepage": "https://github.com/Reyeslim/s7-sesion-I-kickoff-node#readme"
+}

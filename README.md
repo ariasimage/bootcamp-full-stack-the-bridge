@@ -20,6 +20,7 @@ bootcamp-full-stack-the-bridge/
 ├── 04-Sprint-4/                                     Manipulación del DOM
 ├── 05-Sprint-5/                                     Repaso de JavaScript: DOM, eventos y localStorage
 ├── 06-Sprint-6/                                     Asincronía, Promesas y APIs (fetch)
+├── 07-Sprint-7/                                     Node.js: fundamentos y módulos nativos
 ├── add-elements-dom/                                Proyecto: Añadir elementos a una lista (DOM)
 ├── chuckListJoke/                                   Proyecto: Chistes de Chuck Norris (fetch y localStorage)
 ├── control-gastos/                                  Proyecto: Control de gastos personales
@@ -114,6 +115,12 @@ bootcamp-full-stack-the-bridge/
 | [S6-01-js-asincronia-y-promesas-clase](./06-Sprint-6/S6-01-js-asincronia-y-promesas-clase) | Asincronía y promesas: `setTimeout`, `new Promise` y `.then()` |
 | [S6-02-js-fetch-clase](./06-Sprint-6/S6-02-js-fetch-clase) | Fetch API: petición a la API de Chuck Norris con `.then()` y `.catch()` |
 | [S6-03-js-async-await-clase](./06-Sprint-6/S6-03-js-async-await-clase) | `async/await` con `try/catch` y petición a la API de JSONPlaceholder |
+
+## Sprint 7 · Node.js
+
+| Ejercicio | Contenido |
+| --- | --- |
+| [s7-sesion-I-kickoff-node](./07-Sprint-7/s7-sesion-I-kickoff-node) | Fundamentos de Node.js y módulos nativos (`os`, `fs`, `path`, `process`): script que genera un informe del sistema. Se ejecuta con `node index.js` |
 
 ## Cómo ejecutar los ejercicios
 
